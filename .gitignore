@@ -1,0 +1,9 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node / Temp (if any tool is added later)
+node_modules/
+*.log
+.vscode/
+.idea/

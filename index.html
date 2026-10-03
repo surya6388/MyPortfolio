@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surya Kumar Gupta | Embedded Systems & Electronics Engineer</title>
+  <meta name="description" content="Portfolio of Surya Kumar Gupta - B.Tech ECE Student at NIT Delhi specializing in Embedded Systems, IoT Firmware, C++, and Python." />
+  
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Background Glow & Grid Canvas Overlay -->
+  <div class="bg-grid"></div>
+  <div class="bg-radial-glow"></div>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">&lt;</span>Surya<span class="logo-accent"> /&gt;</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#experience" class="nav-item">Experience</a></li>
+        <li><a href="#projects" class="nav-item">Projects</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#education" class="nav-item">Education</a></li>
+        <li><a href="#contact" class="nav-item btn-nav">Get In Touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-status">
+            <span class="status-dot"></span> B.Tech ECE @ NIT Delhi
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight-text">Surya Kumar Gupta</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            Embedded Systems Engineer & Firmware Specialist
+          </h2>
+          <p class="hero-description">
+            Passionate about hardware-software co-design, real-time IoT firmware, dual-radio communication networks, and zero-latency WebSocket telemetry. Strong foundation in DSA, C++, and Python.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-microchip"></i> Explore Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-envelope fa-regular"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github me" target="_blank" aria-label="GitHub Profile" class="social-icon">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile" class="social-icon">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="mailto:241220059@nitdelhi.ac.in" aria-label="Send Email" class="social-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+916388530660" aria-label="Call Phone" class="social-icon">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="code-terminal">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">surya@firmware-lab:~</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="term-prompt">$</span> <span class="term-cmd">cat profile.json</span></p>
+              <pre class="code-block">
+{
+  <span class="code-key">"name"</span>: <span class="code-str">"Surya Kumar Gupta"</span>,
+  <span class="code-key">"institution"</span>: <span class="code-str">"NIT Delhi"</span>,
+  <span class="code-key">"cgpa"</span>: <span class="code-num">9.24</span>,
+  <span class="code-key">"core_focus"</span>: [
+    <span class="code-str">"Embedded C++ Firmware"</span>,
+    <span class="code-str">"LoRa Telemetry Networks"</span>,
+    <span class="code-str">"ESP32-S3 IoT Systems"</span>,
+    <span class="code-str">"Data Structures & Algorithms"</span>
+  ],
+  <span class="code-key">"status"</span>: <span class="code-str">"Seeking Opportunities"</span>
+}</pre>
+              <p><span class="term-prompt">$</span> <span class="term-cmd">esp32-flash --verify</span> <span class="term-cursor">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stat Counter Bar -->
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <h3 class="stat-number">9.24<span class="stat-suffix">/10</span></h3>
+          <p class="stat-label">Academic CGPA</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number">3+</h3>
+          <p class="stat-label">End-to-End Projects</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number">IIT Bhilai</h3>
+          <p class="stat-label">Research Internship</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number">95.8%</h3>
+          <p class="stat-label">CBSE Senior Secondary</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Overview</span>
+          <h2 class="section-title">Professional Summary</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead-text">
+              I am a <strong>B.Tech Electronics and Communication Engineering</strong> student at <strong>National Institute of Technology, Delhi</strong> with hands-on experience in embedded systems and IoT firmware architecture.
+            </p>
+            <p>
+              My expertise bridges hardware microcontrollers (ESP32, ESP32-S3, LoRa radios, IMUs, GPS) with robust backend software pipelines built using C++, Python (Flask, PySerial), and WebSockets. I take pride in engineering zero-latency data visualization interfaces and fault-tolerant telemetry setups.
+            </p>
+            <div class="highlight-boxes">
+              <div class="info-box">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <h4>Software & DSA</h4>
+                  <p>Strong problem-solving fundamentals in C++, Python, and Data Structures & Algorithms.</p>
+                </div>
+              </div>
+              <div class="info-box">
+                <i class="fa-solid fa-satellite-dish"></i>
+                <div>
+                  <h4>Wireless Telemetry</h4>
+                  <p>Design of dual-radio LoRa failover links, AES-128-GCM payload encryption, and HTTP streaming.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card">
+            <h3 class="card-heading"><i class="fa-solid fa-user-graduate"></i> Quick Facts</h3>
+            <ul class="fact-list">
+              <li>
+                <span class="fact-label">Degree:</span>
+                <span class="fact-val">B.Tech in ECE (2024 – Present)</span>
+              </li>
+              <li>
+                <span class="fact-label">College:</span>
+                <span class="fact-val">NIT Delhi</span>
+              </li>
+              <li>
+                <span class="fact-label">Email:</span>
+                <span class="fact-val">241220059@nitdelhi.ac.in</span>
+              </li>
+              <li>
+                <span class="fact-label">Phone:</span>
+                <span class="fact-val">+91-6388530660</span>
+              </li>
+              <li>
+                <span class="fact-label">Leadership:</span>
+                <span class="fact-val">Calling Coordinator, T&P Cell</span>
+              </li>
+              <li>
+                <span class="fact-label">NCC:</span>
+                <span class="fact-val">Pursuing NCC 'B' Certificate</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Work History</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="job-title">Summer Intern</h3>
+                  <h4 class="company-name">
+                    <i class="fa-solid fa-building-columns"></i> IIT Bhilai 
+                    <span class="sub-mention">(Under Prof. Nikhil Chander)</span>
+                  </h4>
+                </div>
+                <span class="timeline-date"><i class="fa-regular fa-calendar"></i> May 23, 2026 – July 15, 2026</span>
+              </div>
+              <ul class="task-list">
+                <li>Developed optimized <strong>C++ firmware</strong> for ESP32 microcontrollers to collect real-time data from IMU (BNO085) and environmental sensors (BMP280).</li>
+                <li>Architected zero-latency web dashboards that process high-frequency BNO085 sensor payloads via <strong>WebSockets</strong>, utilizing optimized DOM manipulation for 3D trajectory mapping.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tag">C++ Firmware</span>
+                <span class="tag">ESP32</span>
+                <span class="tag">BNO085 IMU</span>
+                <span class="tag">BMP280</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">3D DOM Mapping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="divider"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="iot">IoT & Hardware</button>
+          <button class="filter-btn" data-filter="embedded">Embedded Firmware</button>
+          <button class="filter-btn" data-filter="web">Web & APIs</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card" data-category="web iot">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-camera"></i></div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Smart Image Capture System</h3>
+            <p class="project-subtitle">Python, Flask, REST API, ESP32-S3</p>
+            <p class="project-desc">
+              An end-to-end facial recognition and video streaming platform connecting embedded vision hardware to a cloud-ready web interface.
+            </p>
+            <ul class="project-bullets">
+              <li>Built a Flask backend exposing REST APIs for real-time face detection & verification.</li>
+              <li>Engineered image streaming between ESP32-S3 camera module and backend over Wi-Fi.</li>
+              <li>Designed a live web dashboard (HTML/CSS/JS) to display feeds, authentication status, and access logs.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">REST API</span>
+              <span class="tag">ESP32-S3</span>
+              <span class="tag">HTML/CSS/JS</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card" data-category="iot embedded">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Encrypted Dual-Radio IoT Communication System</h3>
+            <p class="project-subtitle">Embedded LoRa File Transfer Protocol</p>
+            <p class="project-desc">
+              Fault-tolerant long-range wireless telemetry architecture with hardware-accelerated security and dual-radio failover capability.
+            </p>
+            <ul class="project-bullets">
+              <li>Architected a dual-radio LoRa network (ESP32, C++) integrating SX1278 (SPI) and RYLR896 (UART) with dynamic failover.</li>
+              <li>Engineered secure data pipeline utilizing hardware-accelerated AES-128-GCM encryption.</li>
+              <li>Developed custom Python GUIs (PySerial) for real-time telemetry monitoring and lossless file reconstruction.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">ESP32</span>
+              <span class="tag">C++</span>
+              <span class="tag">LoRa (SX1278/RYLR896)</span>
+              <span class="tag">AES-128-GCM</span>
+              <span class="tag">PySerial GUI</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card" data-category="embedded iot">
+            <div class="project-header">
+              <div class="project-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="project-links">
+                <a href="https://github.com" target="_blank" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">IoT Geotagged Image Acquisition Device</h3>
+            <p class="project-subtitle">ESP32-S3 + TFT-display + GPS</p>
+            <p class="project-desc">
+              Dual-microcontroller handheld imaging system featuring local HTTP streaming, physical UI freeze controls, and GPS file logging.
+            </p>
+            <ul class="project-bullets">
+              <li>Developed C++ firmware for dual-MCU wireless imaging with local Wi-Fi HTTP streaming to a TFT display.</li>
+              <li>Integrated GPS module, SD card, and physical controls to capture, freeze, and save frames.</li>
+              <li>Implemented dynamic coordinate-embedded filename generation for spatial asset tracking.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">ESP32-S3</span>
+              <span class="tag">C++ Firmware</span>
+              <span class="tag">GPS Module</span>
+              <span class="tag">TFT Display</span>
+              <span class="tag">HTTP Streaming</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Capabilities</span>
+          <h2 class="section-title">Technical Skills & Coursework</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category card">
+            <div class="category-header">
+              <i class="fa-solid fa-code"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>C / C++ (DSA Focus)</span>
+                  <span>Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Python</span>
+                  <span>Advanced</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5 / CSS3 / JavaScript</span>
+                  <span>Proficient</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>SQL / Database Management</span>
+                  <span>Proficient</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>React</span>
+                  <span>Intermediate</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" style="width: 70%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Frameworks -->
+          <div class="skill-category card">
+            <div class="category-header">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <h3>Tools & Frameworks</h3>
+            </div>
+            <div class="pills-wrapper">
+              <span class="skill-pill"><i class="fa-solid fa-laptop-code"></i> Visual Studio</span>
+              <span class="skill-pill"><i class="fa-solid fa-microchip"></i> Arduino IDE</span>
+              <span class="skill-pill"><i class="fa-solid fa-brands fa-git-alt"></i> Git</span>
+              <span class="skill-pill"><i class="fa-solid fa-square-root-variable"></i> MATLAB</span>
+              <span class="skill-pill"><i class="fa-solid fa-flask"></i> Flask</span>
+              <span class="skill-pill"><i class="fa-solid fa-database"></i> DBMS</span>
+              <span class="skill-pill"><i class="fa-solid fa-chart-simple"></i> NumPy / Pandas</span>
+              <span class="skill-pill"><i class="fa-solid fa-chart-line"></i> Matplotlib</span>
+              <span class="skill-pill"><i class="fa-solid fa-wave-square"></i> OptiSystem</span>
+              <span class="skill-pill"><i class="fa-solid fa-terminal"></i> Google Colab</span>
+            </div>
+
+            <div class="os-box">
+              <h4><i class="fa-brands fa-windows"></i> Operating Systems</h4>
+              <p>Windows Environment, Microcontroller RTOS/Firmware Bare-Metal</p>
+            </div>
+          </div>
+
+          <!-- Key Courses Taken -->
+          <div class="skill-category card full-width-cat">
+            <div class="category-header">
+              <i class="fa-solid fa-book-open-reader"></i>
+              <h3>Key Academic Coursework</h3>
+            </div>
+            <div class="courses-grid">
+              <div class="course-group">
+                <h4 class="group-title"><i class="fa-solid fa-desktop"></i> Computer Science Core</h4>
+                <ul>
+                  <li>Data Structures and Algorithms</li>
+                  <li>C Programming</li>
+                  <li>Computer Networks</li>
+                </ul>
+              </div>
+              <div class="course-group">
+                <h4 class="group-title"><i class="fa-solid fa-bolt"></i> Electronics & Communication</h4>
+                <ul>
+                  <li>Digital Electronics</li>
+                  <li>Microprocessor & Microcontroller</li>
+                  <li>Analog and Digital Communication</li>
+                  <li>Control Theory</li>
+                  <li>Signals and Systems</li>
+                  <li>Digital Image Processing</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Credentials</span>
+          <h2 class="section-title">Education & Highlights</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="education-grid">
+          <!-- College -->
+          <div class="edu-card card">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-details">
+              <span class="edu-year">Aug 2024 – Present</span>
+              <h3>National Institute of Technology, Delhi</h3>
+              <p class="edu-degree">B.Tech in Electronics and Communication Engineering</p>
+              <div class="edu-badge">CGPA: 9.24 / 10.0</div>
+            </div>
+          </div>
+
+          <!-- School -->
+          <div class="edu-card card">
+            <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+            <div class="edu-details">
+              <span class="edu-year">2023</span>
+              <h3>Bishop Academy School – CBSE</h3>
+              <p class="edu-degree">Class XII, Senior Secondary</p>
+              <div class="edu-badge">Percentage: 95.8%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="extra-grid">
+          <div class="extra-card card">
+            <i class="fa-solid fa-user-group extra-icon"></i>
+            <div>
+              <h3>Calling Coordinator</h3>
+              <p class="extra-sub">Training and Placement Cell, NIT Delhi (2025–26)</p>
+              <p>Active coordination of placement drives, corporate outreach, and student placement assistance.</p>
+            </div>
+          </div>
+
+          <div class="extra-card card">
+            <i class="fa-solid fa-award extra-icon"></i>
+            <div>
+              <h3>NCC 'B' Certificate Candidate</h3>
+              <p class="extra-sub">National Cadet Corps (2026)</p>
+              <p>Actively developing leadership, discipline, and teamwork through structured drill and field training.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Let's Collaborate</h3>
+            <p>
+              I am open to internship opportunities, embedded firmware projects, IoT hardware development, or technical research collaborations.
+            </p>
+
+            <div class="contact-method">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span>Email</span>
+                <a href="mailto:241220059@nitdelhi.ac.in">241220059@nitdelhi.ac.in</a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+916388530660">+91-6388530660</a>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span>Location</span>
+                <p>National Institute of Technology, Delhi, India</p>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+          </div>
+
+          <form class="contact-form card" id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully! (This form can be connected to Formspree or EmailJS when deployed)');">
+            <h3>Send Me a Message</h3>
+            
+            <div class="form-group">
+              <label for="userName">Your Name</label>
+              <input type="text" id="userName" required placeholder="John Doe" />
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Your Email</label>
+              <input type="email" id="userEmail" required placeholder="john@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" required placeholder="Embedded Firmware Inquiry / Internship" />
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Message</label>
+              <textarea id="userMessage" rows="5" required placeholder="Hi Surya, I saw your LoRa IoT project and would like to connect..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Surya Kumar Gupta. Built with HTML5, CSS3, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
