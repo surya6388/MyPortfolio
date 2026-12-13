@@ -1098,3 +1098,21 @@ ul {
     transform: translateY(0);
   }
 }
+.profile-photo-wrapper {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;              /* use 20px instead for a rounded square */
+  overflow: hidden;
+  border: 3px solid rgba(0, 200, 255, 0.5);
+  box-shadow: 0 0 40px rgba(0, 200, 255, 0.25);
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;               /* keeps your face from stretching */
+  object-position: center top;     /* adjust if your face gets cropped */
+  display: block;
+}
